@@ -2,10 +2,7 @@
 #include <fstream>
 #include <sstream>
 #include <cstring>
-#include <cstdlib>
-#include <cmath>
 #include <cstdio>
-#include <cctype>
 using namespace std;
 
 const int MAX_FILM_TERKAIT = 40;
@@ -529,6 +526,7 @@ void ratingDariSemua(Movie **filtered, int fc, bool seriesMode)
         cout << "Pilih film: ";
     int pilih;
     cin >> pilih;
+    cin.ignore();
     if (pilih < 1 || pilih > fc)
     {
         cout << "Pilihan tidak valid.\n";
@@ -570,6 +568,7 @@ void menuViewFilmGenre(Genre *genreDipilih)
         cout << "[N]ext, [P]revious, [C]lose, [R]ate\n> ";
         char pilih;
         cin >> pilih;
+        cin.ignore();
 
         if (pilih == 'n' || pilih == 'N')
             j = (j + 1) % hitungFilm;
@@ -659,7 +658,7 @@ void semuaFilm(bool seriesMode)
     cout << "[C]lose, [R]ate\n> ";
     char pilih;
     cin >> pilih;
-    if (pilih == 'r')
+    if (pilih == 'r' || pilih == 'R')
         ratingDariSemua(filter, copy, seriesMode);
 
     delete[] all;
@@ -682,6 +681,7 @@ void search()
     cout << "[C]lose, [R]ate\n> ";
     char pilih;
     cin >> pilih;
+    cin.ignore();
     if (pilih == 'r' || pilih == 'R')
         hitungRating(node->data);
 }
@@ -835,6 +835,7 @@ void tampilkanLeaderboard(Movie **film, int total, const string &judul, bool tam
         cout << "Pilih nomor film: ";
         int nomor;
         cin >> nomor;
+        cin.ignore();
         if (nomor < 1 || nomor > limit)
             cout << "Pilihan tidak valid.\n";
         else
