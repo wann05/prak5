@@ -1,0 +1,15 @@
+nama|genre|jumlah_episode|jumlah_season|film_terkait|studio|total_rating|rating
+Andor|Action;Drama;Fiction|24|2|Star Wars|Lucasfilm|48|8.5
+Avengers|Action;Fiction;Comedy|0|0|Avengers: Age of Ultron;Deadpool;Loki;Spider-Man: No Way Home|Marvel|60|8.7
+Avengers: Age of Ultron|Action;Fiction|0|0|Avengers|Marvel|55|7.9
+Baby Driver|Action;Drama;Comedy|0|0||Sony|22|9.5
+Deadpool|Action;Comedy;Drama|0|0|Deadpool 2;X Men: Days of Future Past;Deadpool & Wolverine;Avengers;The Batman|Marvel|50|9.2
+Deadpool & Wolverine|Action;Comedy;Fiction|0|0|Deadpool;Deadpool 2|Marvel|31|8.7
+Deadpool 2|Action;Comedy;Drama|0|0|Deadpool;Deadpool & Wolverine|Marvel|42|8.5
+Interstellar|Drama;Fiction|0|0||Warner Bros|70|9.1
+Loki|Action;Drama;Fiction|12|2|Avengers|Marvel|39|8.1
+Oppenheimer|Drama|0|0||Universal|68|7.7
+Spider-Man: No Way Home|Action;Fiction;Comedy|0|0|Avengers|Marvel|80|5.5
+Star Wars|Action;Drama;Fiction|0|0|Andor|Lucasfilm|100|9.0
+The Batman|Action;Drama|0|0|Deadpool|DC|0|0.0
+X Men: Days of Future Past|Action;Drama;Fiction|0|0|Deadpool|Marvel|35|8.1
